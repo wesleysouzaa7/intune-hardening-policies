@@ -1,0 +1,61 @@
+{
+  "Policy": {
+    "creationSource": null,
+    "technologies": "enrollment",
+    "templateReference": {
+      "templateFamily": "enrollmentConfiguration",
+      "templateDisplayName": "Win365 Device Preparation",
+      "templateDisplayVersion": "Version 1",
+      "templateId": "a6157a7f-aa00-42d9-ac82-7d2479f545db_1"
+    },
+    "priorityMetaData": null,
+    "name": "SettingsCatalog-EndpointSecurity 42",
+    "platforms": "windows10",
+    "settingCount": 1
+  },
+  "settings": [
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingCollectionInstance",
+        "settingDefinitionId": "enrollment_autopilot_dpp_allowedappids",
+        "settingInstanceTemplateReference": {
+          "settingInstanceTemplateId": "a9dedfd6-c3b2-46d9-ae39-91fd0dcb7a20"
+        },
+        "simpleSettingCollectionValue": [
+          {
+            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+            "settingValueTemplateReference": null,
+            "value": "{\"id\":\"baf499f3-2d08-460a-9da8-c8112412d398\",\"type\":\"#microsoft.graph.winGetApp\"}"
+          },
+          {
+            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+            "settingValueTemplateReference": null,
+            "value": "{\"id\":\"37300ea4-d5b7-4f6b-86c2-823eb1109380\",\"type\":\"#microsoft.graph.win32LobApp\"}"
+          },
+          {
+            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+            "settingValueTemplateReference": null,
+            "value": "{\"id\":\"012dc875-47db-466c-a1bd-893f891ba4ab\",\"type\":\"#microsoft.graph.win32LobApp\"}"
+          },
+          {
+            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+            "settingValueTemplateReference": null,
+            "value": "{\"id\":\"886252a5-c00c-4fe7-8a81-db54d34c620c\",\"type\":\"#microsoft.graph.win32LobApp\"}"
+          },
+          {
+            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+            "settingValueTemplateReference": null,
+            "value": "{\"id\":\"15398dfd-1128-4a51-9c32-8460cdda93eb\",\"type\":\"#microsoft.graph.officeSuiteApp\"}"
+          },
+          {
+            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+            "settingValueTemplateReference": null,
+            "value": "{\"id\":\"c1f1c8fe-1386-49f6-bd2b-f12ad257a013\",\"type\":\"#microsoft.graph.win32LobApp\"}"
+          }
+        ],
+        "auditRuleInformation": null
+      },
+      "id": "0"
+    }
+  ]
+}
