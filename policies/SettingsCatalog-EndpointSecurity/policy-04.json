@@ -1,0 +1,71 @@
+{
+  "Policy": {
+    "creationSource": null,
+    "technologies": "mdm",
+    "templateReference": {
+      "templateFamily": "endpointSecurityApplicationControl",
+      "templateDisplayName": "App Control for Business",
+      "templateDisplayVersion": "Version 1",
+      "templateId": "d3849ba8-bf95-467c-9640-aa2334eae9e3_1"
+    },
+    "priorityMetaData": null,
+    "name": "SettingsCatalog-EndpointSecurity 04",
+    "platforms": "windows10",
+    "settingCount": 1
+  },
+  "settings": [
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+        "settingDefinitionId": "device_vendor_msft_policy_config_applicationcontrolv2_buildoptions",
+        "settingInstanceTemplateReference": {
+          "settingInstanceTemplateId": "abc5b8cd-63a0-4a1c-a34d-da84d9a93f62"
+        },
+        "auditRuleInformation": null,
+        "choiceSettingValue": {
+          "children": [
+            {
+              "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+              "settingDefinitionId": "device_vendor_msft_policy_config_applicationcontrolv2_auditmode",
+              "settingInstanceTemplateReference": null,
+              "auditRuleInformation": null,
+              "choiceSettingValue": {
+                "children": [],
+                "settingValueTemplateReference": null,
+                "value": "device_vendor_msft_policy_config_applicationcontrolv2_auditmode_enabled"
+              }
+            },
+            {
+              "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+              "settingDefinitionId": "device_vendor_msft_policy_config_applicationcontrolv2_trustappsfrommanagedinstaller",
+              "settingInstanceTemplateReference": null,
+              "auditRuleInformation": null,
+              "choiceSettingValue": {
+                "children": [],
+                "settingValueTemplateReference": null,
+                "value": "device_vendor_msft_policy_config_applicationcontrolv2_trustappsfrommanagedinstaller_disabled"
+              }
+            },
+            {
+              "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+              "settingDefinitionId": "device_vendor_msft_policy_config_applicationcontrolv2_trustappswithgoodreputation",
+              "settingInstanceTemplateReference": null,
+              "auditRuleInformation": null,
+              "choiceSettingValue": {
+                "children": [],
+                "settingValueTemplateReference": null,
+                "value": "device_vendor_msft_policy_config_applicationcontrolv2_trustappswithgoodreputation_disabled"
+              }
+            }
+          ],
+          "settingValueTemplateReference": {
+            "useTemplateDefault": false,
+            "settingValueTemplateId": "8e9847a2-8a1b-4168-a5fc-4a99cd8cd480"
+          },
+          "value": "device_vendor_msft_policy_config_applicationcontrolv2_buildoptions_built_in_controls_selected"
+        }
+      },
+      "id": "0"
+    }
+  ]
+}
