@@ -1,0 +1,75 @@
+{
+  "Policy": {
+    "creationSource": null,
+    "technologies": "mdm",
+    "templateReference": {
+      "templateFamily": "deviceConfigurationPolicies",
+      "templateDisplayName": "Delivery Optimization",
+      "templateDisplayVersion": "Version 1",
+      "templateId": "132f1027-0325-45e0-854a-6955cd3c68c0_1"
+    },
+    "priorityMetaData": null,
+    "name": "SettingsCatalog-EndpointSecurity 35",
+    "platforms": "windows10",
+    "settingCount": 3
+  },
+  "settings": [
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+        "settingDefinitionId": "device_vendor_msft_policy_config_deliveryoptimization_dodownloadmode",
+        "settingInstanceTemplateReference": {
+          "settingInstanceTemplateId": "8e5ed494-b8fa-49cc-8b80-94e4149296fa"
+        },
+        "auditRuleInformation": null,
+        "choiceSettingValue": {
+          "children": [],
+          "settingValueTemplateReference": {
+            "useTemplateDefault": false,
+            "settingValueTemplateId": "65d2fa9e-34cb-4e96-b8f2-07b1395988e5"
+          },
+          "value": "device_vendor_msft_policy_config_deliveryoptimization_dodownloadmode_1"
+        }
+      },
+      "id": "0"
+    },
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+        "settingDefinitionId": "device_vendor_msft_policy_config_deliveryoptimization_dorestrictpeerselectionby",
+        "settingInstanceTemplateReference": {
+          "settingInstanceTemplateId": "30574884-0f28-4b51-8412-864a2eaae3d7"
+        },
+        "auditRuleInformation": null,
+        "choiceSettingValue": {
+          "children": [],
+          "settingValueTemplateReference": {
+            "useTemplateDefault": false,
+            "settingValueTemplateId": "637cd3a2-f54c-4ed6-95e7-087059169e72"
+          },
+          "value": "device_vendor_msft_policy_config_deliveryoptimization_dorestrictpeerselectionby_0"
+        }
+      },
+      "id": "1"
+    },
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+        "settingDefinitionId": "device_vendor_msft_policy_config_deliveryoptimization_dogroupidsource",
+        "settingInstanceTemplateReference": {
+          "settingInstanceTemplateId": "1893051f-ef5d-42c9-a3ab-db8adeebb5e0"
+        },
+        "auditRuleInformation": null,
+        "choiceSettingValue": {
+          "children": [],
+          "settingValueTemplateReference": {
+            "useTemplateDefault": false,
+            "settingValueTemplateId": "67e903dc-33bd-468d-8a16-86a22b939b1f"
+          },
+          "value": "device_vendor_msft_policy_config_deliveryoptimization_dogroupidsource_0"
+        }
+      },
+      "id": "2"
+    }
+  ]
+}

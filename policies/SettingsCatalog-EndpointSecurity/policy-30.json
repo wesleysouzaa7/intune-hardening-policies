@@ -1,0 +1,46 @@
+{
+  "Policy": {
+    "creationSource": null,
+    "technologies": "mdm",
+    "templateReference": {
+      "templateFamily": "none",
+      "templateDisplayName": null,
+      "templateDisplayVersion": null,
+      "templateId": ""
+    },
+    "priorityMetaData": null,
+    "name": "SettingsCatalog-EndpointSecurity 30",
+    "platforms": "windows10",
+    "settingCount": 1
+  },
+  "settings": [
+    {
+      "settingInstance": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+        "settingDefinitionId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~extensions_extensioninstallforcelist",
+        "settingInstanceTemplateReference": null,
+        "auditRuleInformation": null,
+        "choiceSettingValue": {
+          "children": [
+            {
+              "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingCollectionInstance",
+              "settingDefinitionId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~extensions_extensioninstallforcelist_extensioninstallforcelistdesc",
+              "settingInstanceTemplateReference": null,
+              "simpleSettingCollectionValue": [
+                {
+                  "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                  "settingValueTemplateReference": null,
+                  "value": "hfjadhjooeceemgojogkhlppanjkbobc;https://edge.microsoft.com/extensionwebstorebase/v1/crx"
+                }
+              ],
+              "auditRuleInformation": null
+            }
+          ],
+          "settingValueTemplateReference": null,
+          "value": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~extensions_extensioninstallforcelist_1"
+        }
+      },
+      "id": "0"
+    }
+  ]
+}

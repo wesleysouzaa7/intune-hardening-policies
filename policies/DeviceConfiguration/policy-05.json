@@ -1,0 +1,24 @@
+{
+  "Policy": {
+    "meteredConnectionLimit": "unrestricted",
+    "version": 2,
+    "proxyManualPort": null,
+    "@odata.type": "#microsoft.graph.windowsWifiConfiguration",
+    "deviceManagementApplicabilityRuleOsEdition": null,
+    "deviceManagementApplicabilityRuleOsVersion": null,
+    "networkName": "REVIEW_REQUIRED",
+    "preSharedKey": null,
+    "proxyAutomaticConfigurationUrl": null,
+    "wifiSecurityType": "wpa2Personal",
+    "proxySetting": "none",
+    "proxyManualAddress": null,
+    "connectAutomatically": true,
+    "displayName": "DeviceConfiguration 05",
+    "ssid": "REVIEW_REQUIRED",
+    "forceFIPSCompliance": false,
+    "supportsScopeTags": true,
+    "connectWhenNetworkNameIsHidden": true,
+    "deviceManagementApplicabilityRuleDeviceMode": null,
+    "connectToPreferredNetwork": true
+  }
+}
